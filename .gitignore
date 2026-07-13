@@ -1,0 +1,18 @@
+# Environnement virtuel
+venv/
+
+# Caches Python
+__pycache__/
+*.pyc
+
+# Fichiers macOS / Windows
+.DS_Store
+Thumbs.db
+
+# Données volumineuses (> limite GitHub de 100 Mo) — voir README pour les obtenir
+data/dataset.zip
+data/transactions_data.csv
+data/train_fraud_labels.json
+
+# Sorties du pipeline (parquet bronze)
+bronze/
